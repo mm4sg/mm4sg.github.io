@@ -21,3 +21,6 @@
 .wordmark{display:inline;font:800 1.15rem/1 var(--display);letter-spacing:-.035em}
 .cta-actions{display:flex;justify-content:center;gap:.75rem;flex-wrap:wrap}
 .organizer-links{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:auto}.organizer-links a{font-size:.75rem;font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:.1rem}.organizer-links a:hover{opacity:.55}
+.notice{align-items:center}.notice .button{flex:0 0 auto;white-space:nowrap}.notice span{font-weight:400}@media(max-width:700px){.notice .button{margin-top:1rem}.hero-actions{flex-wrap:wrap}}
+.sponsorship{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,8vw,9rem);background:var(--mint)}.sponsorship>div:last-child{max-width:650px;font-size:1.08rem}.sponsorship .button{margin-top:1.25rem}.sponsor-email{font-size:.78rem;font-weight:700;letter-spacing:.06em;margin-top:.75rem}@media(max-width:700px){.sponsorship{grid-template-columns:1fr;gap:1rem}}
+.sponsor-actions{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
